@@ -1,0 +1,1 @@
+https://mobile.twitter.com/kambara/status/1546830410021146626?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1546830410021146626%7Ctwgr%5E%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fhackaday.com%2F2022%2F07%2F17%2Fobserve-airflow-using-smartphone-and-background-oriented-schlieren%2F
